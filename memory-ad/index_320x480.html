@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Memory Game Ad - 320x480</title>
+<link rel="stylesheet" href="css/style.css" />
+<style>/* stage fit */ html,body{width:320px;height:480px}#ad-root{opacity:0;transition:opacity .18s ease}</style>
+</head>
+<body class="ad-320x480">
+  <div id="ad-root" aria-label="Memory game ad unit" role="application">
+    <div class="hud">
+      <div class="left small">Attempts: <span id="attempts">0</span></div>
+      <div class="right small" id="timer">00:00</div>
+    </div>
+    <div id="board" role="grid" aria-label="Memory tiles"></div>
+
+    <div id="end-screen" style="display:none" aria-hidden="true">
+      <div id="summary">
+        <div id="summary-text"></div>
+        <div style="display:flex;gap:8px;justify-content:center">
+          <button id="replay" class="btn">Replay</button>
+          <button id="cta" class="btn secondary">Learn more</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="js/preload.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
